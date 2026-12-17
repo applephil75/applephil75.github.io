@@ -14,3 +14,4 @@ Specializzato in:
 * Tel e messaggistica: +39 377 124 1447
 * [Palm Beach Crypto Lab:](https://palmbeachcryptolab.neocities.org) decentralizzazione e libertà finanziaria
 * [Linkedin](https://www.linkedin.com/in/filippo-albertin-87b2651)
+* Compendio social in [Blento](https://blento.app/volcanonews.bsky.social)
