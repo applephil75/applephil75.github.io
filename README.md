@@ -14,4 +14,3 @@ Specializzato in:
 * albertin@tuta.io (mail personale)
 * Tel e messaggistica: +39 377 124 1447
 * [Palm Beach Crypto Lab:](https://palmbeachcryptolab.neocities.org) decentralizzazione e libertà finanziaria
-* Compendio [social networking](https://blento.app/volcanonews.bsky.social)
